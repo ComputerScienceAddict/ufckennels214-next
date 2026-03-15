@@ -1,0 +1,38 @@
+export const site = {
+  name: "Ufckennels214 LLC",
+  tagline: "Reliable Landscaping, Junk Removal & Roadside Assistance in the Collin County area",
+  subline: "Fast. Professional. Affordable.",
+  location: "McKinney, Texas & Collin County",
+  phone: process.env.NEXT_PUBLIC_PHONE ?? "214-548-0264",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "info@ufckennels214llc.com",
+  nav: [
+    { href: "/", label: "Home" },
+    { href: "/services", label: "Services" },
+    { href: "/about-us", label: "About" },
+    { href: "/gallery", label: "Gallery" },
+    { href: "/contact", label: "Contact" },
+  ] as const,
+} as const;
+
+export const galleryImages = [
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250814_185718-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250819_124532-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250822_172524-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250823_190905-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250823_191001-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250825_175957-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250827_172556-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250901_150918-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250925_140718-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250926_144553-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250927_123915-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_135320-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_135330-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_140339-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_140358-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_161601-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_161614-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20251013_164124-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20251028_133742-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+  "https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20260218_175855-high.jpg?enable-io=true&fit=bounds&width=1200&height=600",
+];
