@@ -6,7 +6,7 @@ type ServiceCardProps = {
 
 export function ServiceCard({ title, description, icon }: ServiceCardProps) {
   return (
-    <article className="border-l-4 border-emerald-600 bg-gray-50 py-5 pl-6 pr-5">
+    <article className="border-l-4 border-emerald-600 bg-gray-50 py-5 pl-5 pr-4 sm:pl-6 sm:pr-5 rounded-r-lg">
       {icon && (
         <div className="mb-4 text-emerald-600 [&_svg]:w-8 [&_svg]:h-8">
           {icon}

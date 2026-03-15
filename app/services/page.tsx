@@ -52,15 +52,15 @@ export default function ServicesPage() {
         backLink={{ href: "/", label: "Home" }}
       />
 
-      <section className="py-16 bg-white">
-        <div className="mx-auto max-w-6xl px-6">
+      <section className="py-12 sm:py-16 bg-white">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h2 className="text-xl font-bold text-gray-900 mb-2">
             Our lawn care services
           </h2>
           <p className="text-gray-600 max-w-3xl mb-10">
             From routine maintenance to complete property transformations, we offer a wide range of services to keep your property looking its best.
           </p>
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid gap-6 sm:gap-8 md:grid-cols-3">
             {services.map((s) => (
               <ServiceCard
                 key={s.title}
@@ -71,15 +71,15 @@ export default function ServicesPage() {
             ))}
           </div>
           <div className="mt-10">
-            <a href="/contact" className="font-semibold text-emerald-700 hover:underline">
+            <a href="/contact" className="inline-flex items-center min-h-[48px] font-semibold text-emerald-700 hover:underline touch-manipulation">
               Get a free quote
             </a>
           </div>
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
-        <div className="mx-auto max-w-6xl px-6">
+      <section className="py-12 sm:py-16 bg-gray-50">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
               <h2 className="text-xl font-bold text-gray-900 mb-4">
@@ -113,14 +113,14 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-emerald-800 text-white">
-        <div className="mx-auto max-w-3xl px-6 text-center">
+      <section className="py-12 sm:py-16 bg-emerald-800 text-white">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 text-center">
           <p className="text-lg text-emerald-100">
             Call or text for a free quote.
           </p>
           <a
             href={`tel:${site.phone.replace(/-/g, "")}`}
-            className="mt-4 inline-block text-2xl font-bold hover:underline"
+            className="mt-4 inline-flex items-center justify-center min-h-[52px] w-full sm:w-auto py-3 px-6 rounded-xl bg-white/15 hover:bg-white/25 text-2xl font-bold transition-colors touch-manipulation"
           >
             {site.phone}
           </a>

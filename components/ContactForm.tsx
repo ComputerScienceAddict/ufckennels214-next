@@ -43,7 +43,7 @@ export function ContactForm() {
           onChange={(e) => setName(e.target.value)}
           onFocus={() => setFocused("name")}
           onBlur={() => setFocused(null)}
-          className="w-full rounded-xl border-2 border-gray-200 px-4 py-3.5 focus:border-emerald-500 focus:outline-none transition-colors bg-white"
+          className="w-full min-h-[48px] rounded-xl border-2 border-gray-200 px-4 py-3.5 focus:border-emerald-500 focus:outline-none transition-colors bg-white text-base"
         />
       </div>
       
@@ -66,7 +66,7 @@ export function ContactForm() {
           onChange={(e) => setEmail(e.target.value)}
           onFocus={() => setFocused("email")}
           onBlur={() => setFocused(null)}
-          className="w-full rounded-xl border-2 border-gray-200 px-4 py-3.5 focus:border-emerald-500 focus:outline-none transition-colors bg-white"
+          className="w-full min-h-[48px] rounded-xl border-2 border-gray-200 px-4 py-3.5 focus:border-emerald-500 focus:outline-none transition-colors bg-white text-base"
         />
       </div>
       
@@ -89,14 +89,14 @@ export function ContactForm() {
           onChange={(e) => setMessage(e.target.value)}
           onFocus={() => setFocused("message")}
           onBlur={() => setFocused(null)}
-          className="w-full rounded-xl border-2 border-gray-200 px-4 py-3.5 focus:border-emerald-500 focus:outline-none transition-colors bg-white resize-none"
+          className="w-full min-h-[120px] rounded-xl border-2 border-gray-200 px-4 py-3.5 focus:border-emerald-500 focus:outline-none transition-colors bg-white resize-none text-base"
         />
       </div>
       
       <button
         type="submit"
         disabled={status === "sending"}
-        className="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-lg shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/40 hover:scale-[1.02] transition-all duration-300 disabled:opacity-70 disabled:hover:scale-100"
+        className="w-full min-h-[52px] py-4 px-6 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-lg shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/40 hover:scale-[1.02] transition-all duration-300 disabled:opacity-70 disabled:hover:scale-100 touch-manipulation active:scale-[0.99]"
       >
         {status === "sent" ? (
           <span className="flex items-center justify-center gap-2">

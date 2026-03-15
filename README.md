@@ -47,3 +47,29 @@ Modern marketing site for **Ufckennels214 LLC** (landscaping, junk removal, road
 ## Contact form
 
 The contact form opens the user’s email client with a pre-filled mailto link. To use a backend (e.g. send email from the server), add an API route (e.g. `app/api/contact/route.ts`) and point the form to it; keep `CONTACT_EMAIL` or similar in env for the recipient.
+
+## Push to GitHub
+
+The repo is already initialized with an initial commit. To push to GitHub using a token from an env file:
+
+1. **Create a GitHub Personal Access Token** (Settings → Developer settings → Personal access tokens) with `repo` scope.
+
+2. **Add the token to a `.env` file** in this folder or in the parent `Websites` folder. Use exactly one of these formats (no space around `=`):
+   ```
+   GITHUB_TOKEN=ghp_yourTokenHere
+   ```
+   or
+   ```
+   GH_TOKEN=ghp_yourTokenHere
+   ```
+
+3. **Run the push script** (creates the repo `ufckennels214-next` under your GitHub user and pushes):
+   ```powershell
+   cd ufckennels214-next
+   .\push-to-github.ps1
+   ```
+   Or set the token in the session and run:
+   ```powershell
+   $env:GITHUB_TOKEN = 'ghp_yourTokenHere'
+   .\push-to-github.ps1
+   ```

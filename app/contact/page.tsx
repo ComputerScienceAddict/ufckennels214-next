@@ -26,9 +26,9 @@ export default function ContactPage() {
         backLink={{ href: "/", label: "Home" }}
       />
 
-      <section className="py-16 bg-white">
-        <div className="mx-auto max-w-6xl px-6">
-          <div className="grid lg:grid-cols-5 gap-12">
+      <section className="py-12 sm:py-16 bg-white">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="grid lg:grid-cols-5 gap-10 lg:gap-12">
             <div className="lg:col-span-2 space-y-8">
               <div>
                 <h2 className="text-lg font-bold text-gray-900 mb-2">
@@ -36,7 +36,7 @@ export default function ContactPage() {
                 </h2>
                 <a
                   href={`tel:${site.phone.replace(/-/g, "")}`}
-                  className="text-2xl font-bold text-emerald-600 hover:underline"
+                  className="inline-block min-h-[48px] py-2 text-2xl font-bold text-emerald-600 hover:underline touch-manipulation"
                 >
                   {site.phone}
                 </a>
@@ -48,7 +48,7 @@ export default function ContactPage() {
                 </h2>
                 <a
                   href={`mailto:${site.email}`}
-                  className="text-emerald-600 hover:underline"
+                  className="inline-block min-h-[48px] py-2 text-emerald-600 hover:underline touch-manipulation break-all"
                 >
                   {site.email}
                 </a>
@@ -76,7 +76,7 @@ export default function ContactPage() {
             </div>
 
             <div className="lg:col-span-3">
-              <div className="p-6 md:p-8 rounded-xl border border-gray-200 bg-gray-50">
+              <div className="p-4 sm:p-6 md:p-8 rounded-xl border border-gray-200 bg-gray-50">
                 <h2 className="text-xl font-bold text-gray-900 mb-2">
                   Get your free quote
                 </h2>

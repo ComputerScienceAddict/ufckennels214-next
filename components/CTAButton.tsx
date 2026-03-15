@@ -35,7 +35,7 @@ export function CTAButton({
   return (
     <Link
       href={href}
-      className={`inline-flex items-center justify-center font-bold rounded-full transition-all duration-300 ${sizeClasses[size]} ${variantClasses[variant]} ${className}`}
+      className={`inline-flex items-center justify-center font-bold rounded-full transition-all duration-300 min-h-[48px] touch-manipulation active:scale-[0.98] ${sizeClasses[size]} ${variantClasses[variant]} ${className}`}
     >
       {children}
     </Link>

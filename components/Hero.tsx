@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-[100dvh] min-h-screen flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0">
         <Image
           src="https://primary.jwwb.nl/public/h/q/s/temp-mzalaflchauwdzaniiur/20250929_135320-high.jpg?enable-io=true&fit=bounds&width=1920&height=1080"
@@ -15,8 +15,8 @@ export function Hero() {
         <div className="absolute inset-0 bg-emerald-900/85" />
       </div>
 
-      <div className="relative mx-auto w-full max-w-3xl px-4 py-24 sm:px-6 sm:py-28 text-center">
-        <div className="rounded-xl sm:rounded-2xl border border-white/20 bg-black/35 px-5 py-8 backdrop-blur-md sm:px-12 sm:py-14">
+      <div className="relative mx-auto w-full max-w-3xl px-4 py-20 sm:px-6 sm:py-28 text-center pb-[max(5rem,env(safe-area-inset-bottom))]">
+        <div className="rounded-xl sm:rounded-2xl border border-white/20 bg-black/35 px-4 py-6 backdrop-blur-md sm:px-12 sm:py-14">
           <span className="inline-block rounded-full border border-emerald-400/60 bg-emerald-500/20 px-3 py-1.5 text-xs sm:text-sm font-medium text-emerald-100 opacity-0 animate-fade-in-up">
             McKinney, TX · Collin County
           </span>
@@ -41,17 +41,17 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-8 opacity-0 animate-fade-in-up animation-delay-350 px-2">
+        <div className="mt-8 sm:mt-12 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-3 sm:gap-8 opacity-0 animate-fade-in-up animation-delay-350 px-2">
           <a
             href="/contact"
-            className="min-h-[48px] min-w-[48px] inline-flex items-center justify-center text-white text-base sm:text-lg font-semibold underline underline-offset-4 hover:no-underline transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.5)] active:opacity-80 touch-manipulation"
+            className="min-h-[52px] w-full sm:w-auto sm:min-w-0 inline-flex items-center justify-center text-white text-base sm:text-lg font-semibold underline underline-offset-4 hover:no-underline transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.5)] active:opacity-80 touch-manipulation rounded-lg bg-white/10 sm:bg-transparent py-3 sm:py-0"
           >
             Get a free quote
           </a>
           <span className="text-white/40 animate-fade-in animation-delay-500 hidden sm:inline" aria-hidden>|</span>
           <a
             href={`tel:${site.phone.replace(/-/g, "")}`}
-            className="min-h-[48px] inline-flex items-center justify-center text-white text-base sm:text-lg font-semibold hover:underline transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.5)] active:opacity-80"
+            className="min-h-[52px] w-full sm:w-auto inline-flex items-center justify-center text-white text-base sm:text-lg font-semibold hover:underline transition-all duration-300 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.5)] active:opacity-80 touch-manipulation rounded-lg bg-white/10 sm:bg-transparent py-3 sm:py-0"
           >
             {site.phone}
           </a>

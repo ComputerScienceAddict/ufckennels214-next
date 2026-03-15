@@ -8,7 +8,7 @@ type PageHeaderProps = {
 
 export function PageHeader({ title, description, backLink }: PageHeaderProps) {
   return (
-    <header className="bg-emerald-800 text-white pt-20 pb-12 sm:pt-24 sm:pb-16">
+    <header className="bg-emerald-800 text-white pt-[calc(4rem+env(safe-area-inset-top))] pb-12 sm:pt-24 sm:pb-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         {backLink && (
           <Link

@@ -25,12 +25,12 @@ export default function HomePage() {
           <p className="mt-3 text-lg text-gray-600 max-w-2xl opacity-0 animate-fade-in-up animation-delay-200">
             Landscaping and lawn care, junk removal, and roadside assistance in McKinney, Texas and Collin County.
           </p>
-          <div className="mt-8 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div className="mt-8 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
             {pageLinks.map(({ href, label, summary }, i) => (
               <Link
                 key={href}
                 href={href}
-                className="group block border-l-4 border-emerald-500 bg-gray-50 pl-4 pr-4 py-4 sm:pl-5 sm:py-5 min-h-[80px] hover:bg-emerald-50/80 hover:border-emerald-600 transition-all duration-300 opacity-0 animate-fade-in-up hover:scale-[1.02] hover:shadow-md active:scale-[0.99] touch-manipulation"
+                className="group block border-l-4 border-emerald-500 bg-gray-50 pl-4 pr-4 py-4 sm:pl-5 sm:py-5 min-h-[88px] rounded-r-lg hover:bg-emerald-50/80 hover:border-emerald-600 transition-all duration-300 opacity-0 animate-fade-in-up hover:scale-[1.02] hover:shadow-md active:scale-[0.99] touch-manipulation"
                 style={{ animationDelay: `${300 + i * 120}ms` }}
               >
                 <h3 className="text-lg font-semibold text-gray-900 group-hover:text-emerald-800 transition-colors">
@@ -83,16 +83,16 @@ export default function HomePage() {
           <p className="mt-2 text-gray-600 text-sm sm:text-base">
             Call, text, or send a message.
           </p>
-          <div className="mt-6 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-6">
+          <div className="mt-6 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-6 w-full max-w-sm sm:max-w-none mx-auto">
             <a
               href="/contact"
-              className="min-h-[48px] inline-flex items-center justify-center font-semibold text-emerald-700 hover:text-emerald-800 underline underline-offset-2 touch-manipulation"
+              className="min-h-[52px] w-full sm:w-auto inline-flex items-center justify-center font-semibold text-emerald-700 hover:text-emerald-800 underline underline-offset-2 touch-manipulation rounded-lg bg-emerald-50 sm:bg-transparent py-3 border border-emerald-200 sm:border-0"
             >
               Contact us
             </a>
             <a
               href={`tel:${site.phone.replace(/-/g, "")}`}
-              className="min-h-[48px] inline-flex items-center justify-center font-semibold text-gray-900 hover:text-emerald-700 touch-manipulation"
+              className="min-h-[52px] w-full sm:w-auto inline-flex items-center justify-center font-semibold text-gray-900 hover:text-emerald-700 touch-manipulation rounded-lg bg-white sm:bg-transparent py-3 border border-gray-300 sm:border-0"
             >
               {site.phone}
             </a>
